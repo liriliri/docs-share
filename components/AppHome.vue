@@ -139,6 +139,7 @@ onMounted(() => {
 }
 
 .background-canvas {
+  background-color: #000;
   position: absolute;
   left: 0;
   top: 0;
