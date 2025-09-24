@@ -1,11 +1,8 @@
 import * as fs from 'fs'
 import * as path from 'path'
-import { fileURLToPath } from 'node:url'
 import { HeadConfig } from 'vitepress'
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url))
-
-const icon = (name: string) => {
+export const icon = (name: string) => {
   return fs.readFileSync(path.resolve(__dirname, `${name}.svg`), 'utf8')
 }
 
