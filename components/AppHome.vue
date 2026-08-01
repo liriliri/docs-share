@@ -295,7 +295,7 @@ onMounted(() => {
    screenshots that lift on hover, and oversized index numerals as the
    structural device tying the rows together. */
 .features {
-  padding: 80px 0 96px;
+  padding: 40px 0 80px;
   background: var(--vp-c-bg, #fff);
 }
 
@@ -304,7 +304,7 @@ onMounted(() => {
   grid-template-columns: 1fr 1fr;
   gap: 56px;
   align-items: center;
-  margin: 56px 0;
+  margin: 0;
 }
 /* Hairline divider between rows — structural, not decorative. */
 .feature-row + .feature-row {
