@@ -39,6 +39,15 @@ const renderPass = ref([
 
 const recommended = ref('')
 
+function trackDownload(d) {
+  if (typeof window.gtag !== 'function') return
+  window.gtag('event', 'download', {
+    platform: d.key,
+    file_extension: d.ext,
+    link_url: d.href,
+  })
+}
+
 onMounted(() => {
   let os = detectOs()
   if (os === 'os x') {
@@ -70,6 +79,7 @@ onMounted(() => {
             :href="d.href"
             target="_blank"
             rel="noopener"
+            @click="trackDownload(d)"
           >
             <span>{{ d.name }}</span>
             <small>{{ d.ext }}</small>
